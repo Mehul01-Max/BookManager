@@ -1,0 +1,4 @@
+com/bits/bookmanager/repository/BookRepositoryTest.class
+com/bits/bookmanager/repository/AuthorRepositoryTest.class
+com/bits/bookmanager/service/AuthorServiceTest.class
+com/bits/bookmanager/service/BookServiceTest.class

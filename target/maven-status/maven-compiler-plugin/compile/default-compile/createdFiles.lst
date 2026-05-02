@@ -1,0 +1,10 @@
+com/bits/bookmanager/service/BookService.class
+com/bits/bookmanager/service/AuthorService.class
+com/bits/bookmanager/BookManagerApplication.class
+com/bits/bookmanager/controller/HomeController.class
+com/bits/bookmanager/controller/BookController.class
+com/bits/bookmanager/model/Book.class
+com/bits/bookmanager/repository/AuthorRepository.class
+com/bits/bookmanager/controller/AuthorController.class
+com/bits/bookmanager/repository/BookRepository.class
+com/bits/bookmanager/model/Author.class

@@ -1,0 +1,21 @@
+INSERT INTO author (name, bio, nationality) VALUES ('George Orwell', 'English novelist, essayist, journalist and critic', 'British');
+INSERT INTO author (name, bio, nationality) VALUES ('J.K. Rowling', 'Author of the Harry Potter series', 'British');
+INSERT INTO author (name, bio, nationality) VALUES ('J.R.R. Tolkien', 'Author of The Lord of the Rings', 'British');
+INSERT INTO author (name, bio, nationality) VALUES ('Agatha Christie', 'Known for her sixty-six detective novels', 'British');
+INSERT INTO author (name, bio, nationality) VALUES ('Stephen King', 'Author of horror, supernatural fiction, suspense, crime', 'American');
+INSERT INTO author (name, bio, nationality) VALUES ('Mark Twain', 'American writer, humorist, entrepreneur, publisher, and lecturer', 'American');
+INSERT INTO author (name, bio, nationality) VALUES ('Jane Austen', 'Known primarily for her six major novels', 'British');
+INSERT INTO author (name, bio, nationality) VALUES ('Ernest Hemingway', 'American novelist, short-story writer, journalist, and sportsman', 'American');
+INSERT INTO author (name, bio, nationality) VALUES ('F. Scott Fitzgerald', 'American novelist, essayist, screenwriter, and short-story writer', 'American');
+INSERT INTO author (name, bio, nationality) VALUES ('Leo Tolstoy', 'Russian writer who is regarded as one of the greatest authors of all time', 'Russian');
+
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('1984', '978-0451524935', 1949, 1);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('Harry Potter and the Sorcerers Stone', '978-0590353427', 1997, 2);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('The Hobbit', '978-0547928227', 1937, 3);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('And Then There Were None', '978-0062073488', 1939, 4);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('The Shining', '978-0307743657', 1977, 5);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('The Adventures of Tom Sawyer', '978-0486400778', 1876, 6);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('Pride and Prejudice', '978-0141439518', 1813, 7);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('The Old Man and the Sea', '978-0684801223', 1952, 8);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('The Great Gatsby', '978-0743273565', 1925, 9);
+INSERT INTO book (title, isbn, publication_year, author_id) VALUES ('War and Peace', '978-1400079988', 1869, 10);
